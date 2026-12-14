@@ -59,4 +59,4 @@ All six benches pass with Icarus Verilog 12. The game bench exercises the render
 
 ## Board setup
 
-The original design used Vivado 2023.2 and FPGA part `xc7a35tlcpg236-2L`. Select `Snake_Top` as the synthesis top and add the original lab’s `fpga_lab_constraints.xdc` as a constraints source. Connect a VGA monitor and a keyboard to the board’s USB host port, generate the bitstream, and program the board through Vivado Hardware Manager.
+The original design used Vivado 2023.2 and FPGA part `xc7a35tlcpg236-2L`. Select `Snake_Top` as the synthesis top and add [the board constraints](constraints/fpga_lab_constraints.xdc) as a constraints source. Connect a VGA monitor and a keyboard to the board’s USB host port, generate the bitstream, and program the board through Vivado Hardware Manager.
